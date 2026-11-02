@@ -36,7 +36,7 @@ Later guide chapters (jobs, external HTTP mocks, coverage habits) keep using thi
 
 ## Requirements
 
-- Ruby **4.0.2** (see `.ruby-version`)
+- Ruby **4.0.9** (see `.ruby-version`)
 - Bundler
 - SQLite (via the `sqlite3` gem)
 - Chrome or Chromium for system tests (headless Selenium)
